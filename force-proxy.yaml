@@ -6,3 +6,4 @@ payload:
   - DOMAIN,hub5pr.v6.phub.sandai.net
   - DOMAIN,hubciddata.sandai.net
   - DOMAIN-SUFFIX,steamcommunity.com
+  - DOMAIN-KEYWORD,GOOGLE
