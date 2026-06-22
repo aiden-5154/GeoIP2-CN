@@ -1,0 +1,8 @@
+payload:
+  - DOMAIN,dlandroid.rcv.sandai.net
+  - DOMAIN,hub5idx.v6.shub.sandai.net
+  - DOMAIN,hub5pn.wap.sandai.net
+  - DOMAIN,hub5pnc.sandai.net
+  - DOMAIN,hub5pr.v6.phub.sandai.net
+  - DOMAIN,hubciddata.sandai.net
+  - DOMAIN-SUFFIX,steamcommunity.com
