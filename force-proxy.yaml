@@ -7,3 +7,4 @@ payload:
   - DOMAIN,hubciddata.sandai.net
   - DOMAIN-SUFFIX,steamcommunity.com
   - DOMAIN-KEYWORD,GOOGLE
+  - DOMAIN-SUFFIX,HP.COM
